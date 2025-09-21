@@ -1,0 +1,192 @@
+/* General Styling & Font Import */
+:root {
+    --primary-color: #005A9C; /* A professional blue */
+    --secondary-color: #FFC107; /* A vibrant yellow for attention */
+    --dark-text: #333333;
+    --light-text: #FFFFFF;
+    --background-light: #f9f9f9;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: var(--dark-text);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+}
+
+/* Hero (Header) Section */
+.hero {
+    background: linear-gradient(rgba(0, 90, 156, 0.8), rgba(0, 90, 156, 0.8)), url('https://source.unsplash.com/1600x900/?learning,english') no-repeat center center/cover;
+    color: var(--light-text);
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero .subheader {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero .hero-text {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+/* Call-to-Action (CTA) Button */
+.cta-button {
+    background-color: var(--secondary-color);
+    color: var(--dark-text);
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.cta-button:hover {
+    background-color: #ffb300;
+    transform: translateY(-3px);
+}
+
+/* Benefits Section */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: left;
+}
+
+.benefit-item {
+    background: var(--background-light);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid var(--primary-color);
+}
+
+/* Testimonials & Programs Section (Card-based) */
+.testimonials, .programs {
+    background-color: var(--background-light);
+}
+
+.testimonial-cards, .program-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: var(--light-text);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    flex-basis: 300px; /* Each card takes up around 300px */
+    flex-grow: 1;
+}
+
+.card .quote {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.card .author {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.program-card {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+}
+
+/* Bonus CTA Section */
+.bonus-cta {
+    background-color: var(--primary-color);
+    color: var(--light-text);
+}
+
+.bonus-cta h2 {
+    color: var(--secondary-color);
+}
+
+.bonus-cta .urgency {
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-text);
+    color: var(--light-text);
+    padding: 30px 0;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer .social-links {
+    margin: 20px 0;
+}
+
+footer .social-links a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+footer .social-links a:hover {
+    color: var(--light-text);
+}
+
+footer .copyright {
+    font-size: 0.9rem;
+    margin-top: 20px;
+    opacity: 0.7;
+}
+
+/* Responsive Design for Mobile Devices */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    h2 {
+        font-size: 1.8rem;
+    }
+    .benefits-grid {
+        grid-template-columns: 1fr; /* Stack benefits on top of each other */
+    }
+}
